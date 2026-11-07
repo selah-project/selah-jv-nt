@@ -1,0 +1,213 @@
+{:lang :jv,
+ :book :1-timothy,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (morphgnt word-per-line 1.4) — one gloss per token",
+ :model "glm-5.3",
+ :verses
+ {1
+  [["Παρακαλῶ" "Aku nyengkuyung"]
+   ["οὖν" "dadi"]
+   ["πρῶτον" "pisan-pisan"]
+   ["πάντων" "kabeh"]
+   ["ποιεῖσθαι" "nggawe"]
+   ["δεήσεις," "panyuwunan"]
+   ["προσευχάς," "donga"]
+   ["ἐντεύξεις," "pamohonan"]
+   ["εὐχαριστίας," "syukur"]
+   ["ὑπὲρ" "kanggo"]
+   ["πάντων" "kabeh"]
+   ["ἀνθρώπων," "manungsa"]],
+  2
+  [["ὑπὲρ" "kanggo"]
+   ["βασιλέων" "raja-raja"]
+   ["καὶ" "lan"]
+   ["πάντων" "kabeh"]
+   ["τῶν" "[art.]"]
+   ["ἐν" "ing"]
+   ["ὑπεροχῇ" "kalungguhan luhur"]
+   ["ὄντων," "sing"]
+   ["ἵνα" "supaya"]
+   ["ἤρεμον" "tentrem"]
+   ["καὶ" "lan"]
+   ["ἡσύχιον" "meneng"]
+   ["βίον" "urip"]
+   ["διάγωμεν" "kita nglampahi"]
+   ["ἐν" "ing"]
+   ["πάσῃ" "kabeh"]
+   ["εὐσεβείᾳ" "kakurmatan marang Allah"]
+   ["καὶ" "lan"]
+   ["σεμνότητι." "kawibawan"]],
+  3
+  [["τοῦτο" "Iki"]
+   ["καλὸν" "apik"]
+   ["καὶ" "lan"]
+   ["ἀπόδεκτον" "kacepeng"]
+   ["ἐνώπιον" "ing ngarsane"]
+   ["τοῦ" "[art.]"]
+   ["σωτῆρος" "Juruselamet"]
+   ["ἡμῶν" "kita"]
+   ["θεοῦ," "Allah"]],
+  4
+  [["ὃς" "sing"]
+   ["πάντας" "kabeh"]
+   ["ἀνθρώπους" "manungsa"]
+   ["θέλει" "karsa"]
+   ["σωθῆναι" "kasilametake"]
+   ["καὶ" "lan"]
+   ["εἰς" "menyang"]
+   ["ἐπίγνωσιν" "pangerten"]
+   ["ἀληθείας" "kaleresan"]
+   ["ἐλθεῖν." "teka"]],
+  5
+  [["εἷς" "Siji"]
+   ["γὰρ" "sebab"]
+   ["θεός," "Allah"]
+   ["εἷς" "siji"]
+   ["καὶ" "lan"]
+   ["μεσίτης" "perantara"]
+   ["θεοῦ" "Allah"]
+   ["καὶ" "lan"]
+   ["ἀνθρώπων," "manungsa"]
+   ["ἄνθρωπος" "manungsa"]
+   ["Χριστὸς" "Kristus"]
+   ["Ἰησοῦς," "Yesus"]],
+  6
+  [["ὁ" "[art.]"]
+   ["δοὺς" "sing maringi"]
+   ["ἑαυτὸν" "dheweke"]
+   ["ἀντίλυτρον" "tebusan"]
+   ["ὑπὲρ" "kanggo"]
+   ["πάντων," "kabeh"]
+   ["τὸ" "[art.]"]
+   ["μαρτύριον" "keseksenan"]
+   ["καιροῖς" "ing jaman"]
+   ["ἰδίοις·" "dhewe"]],
+  7
+  [["εἰς" "kanggo"]
+   ["ὃ" "sing"]
+   ["ἐτέθην" "aku didadekake"]
+   ["ἐγὼ" "aku"]
+   ["κῆρυξ" "juru weneh wara-wara"]
+   ["καὶ" "lan"]
+   ["ἀπόστολος" "utusan"]
+   ["ἀλήθειαν" "kaleresan"]
+   ["λέγω," "aku ngandika"]
+   ["οὐ" "ora"]
+   ["ψεύδομαι" "aku goroh"]
+   ["διδάσκαλος" "guru"]
+   ["ἐθνῶν" "para bangsa"]
+   ["ἐν" "ing"]
+   ["πίστει" "iman"]
+   ["καὶ" "lan"]
+   ["ἀληθείᾳ." "kaleresan"]],
+  8
+  [["Βούλομαι" "Aku karsa"]
+   ["οὖν" "dadi"]
+   ["προσεύχεσθαι" "ndonga"]
+   ["τοὺς" "[art.]"]
+   ["ἄνδρας" "para lanang"]
+   ["ἐν" "ing"]
+   ["παντὶ" "saben"]
+   ["τόπῳ," "papan"]
+   ["ἐπαίροντας" "unggahake"]
+   ["ὁσίους" "suci"]
+   ["χεῖρας" "tangan"]
+   ["χωρὶς" "tanpa"]
+   ["ὀργῆς" "murate"]
+   ["καὶ" "lan"]
+   ["διαλογισμοῦ·" "panyawangan"]],
+  9
+  [["ὡσαύτως" "Kajaba iku"]
+   ["καὶ" "uga"]
+   ["γυναῖκας" "para wadon"]
+   ["ἐν" "ing"]
+   ["καταστολῇ" "sandhangan"]
+   ["κοσμίῳ" "roro"]
+   ["μετὰ" "karo"]
+   ["αἰδοῦς" "isin"]
+   ["καὶ" "lan"]
+   ["σωφροσύνης" "kawikanan ngendhikake awak"]
+   ["κοσμεῖν" "ngolah rai"]
+   ["ἑαυτάς," "awake dhewe"]
+   ["μὴ" "aja"]
+   ["ἐν" "ing"]
+   ["πλέγμασιν" "gelung rambut"]
+   ["καὶ" "lan"]
+   ["χρυσῷ" "emas"]
+   ["ἢ" "utawa"]
+   ["μαργαρίταις" "mutiara"]
+   ["ἢ" "utawa"]
+   ["ἱματισμῷ" "sandhangan"]
+   ["πολυτελεῖ," "sing larang regane"]],
+  10
+  [["ἀλλ'" "nanging"]
+   ["ὃ" "sing"]
+   ["πρέπει" "cocog"]
+   ["γυναιξὶν" "para wadon"]
+   ["ἐπαγγελλομέναις" "sing nadhari"]
+   ["θεοσέβειαν," "kasugihan marang Allah"]
+   ["δι'" "liwat"]
+   ["ἔργων" "papatutan"]
+   ["ἀγαθῶν." "becik"]],
+  11
+  [["Γυνὴ" "Wadon"]
+   ["ἐν" "ing"]
+   ["ἡσυχίᾳ" "kamenengan"]
+   ["μανθανέτω" "sinaua"]
+   ["ἐν" "ing"]
+   ["πάσῃ" "kabeh"]
+   ["ὑποταγῇ·" "kampanyektane"]],
+  12
+  [["διδάσκειν" "mulang"]
+   ["δὲ" "nanging"]
+   ["γυναικὶ" "wong wadon"]
+   ["οὐκ" "ora"]
+   ["ἐπιτρέπω," "aku ngidini"]
+   ["οὐδὲ" "uga ora"]
+   ["αὐθεντεῖν" "nggonake dhewe"]
+   ["ἀνδρός," "wong lanang"]
+   ["ἀλλ'" "nanging"]
+   ["εἶναι" "dadi"]
+   ["ἐν" "ing"]
+   ["ἡσυχίᾳ." "katenengan"]],
+  13
+  [["Ἀδὰμ" "Adam"]
+   ["γὰρ" "sebab"]
+   ["πρῶτος" "kapisan"]
+   ["ἐπλάσθη," "kawangun"]
+   ["εἶτα" "sawise iku"]
+   ["Εὔα·" "Ewa"]],
+  14
+  [["καὶ" "lan"]
+   ["Ἀδὰμ" "Adam"]
+   ["οὐκ" "ora"]
+   ["ἠπατήθη," "kena tipu"]
+   ["ἡ" "sang"]
+   ["δὲ" "nanging"]
+   ["γυνὴ" "wong wadon"]
+   ["ἐξαπατηθεῖσα" "kasedhoti"]
+   ["ἐν" "ing"]
+   ["παραβάσει" "langgar"]
+   ["γέγονεν," "dadi"]],
+  15
+  [["σωθήσεται" "bakal kaslametake"]
+   ["δὲ" "nanging"]
+   ["διὰ" "liwat"]
+   ["τῆς" "sang"]
+   ["τεκνογονίας," "nampi anak"]
+   ["ἐὰν" "menawa"]
+   ["μείνωσιν" "tetep"]
+   ["ἐν" "ing"]
+   ["πίστει" "iman"]
+   ["καὶ" "lan"]
+   ["ἀγάπῃ" "katresnan"]
+   ["καὶ" "lan"]
+   ["ἁγιασμῷ" "kasucen"]
+   ["μετὰ" "karo"]
+   ["σωφροσύνης." "akal sehat"]]},
+ :sweep
+ [{:step :article-mark,
+   :at "2026-10-13T15:54:44.407613557Z",
+   :mark "[art.]",
+   :folded 5}]}
